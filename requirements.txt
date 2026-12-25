@@ -16,3 +16,7 @@ seaborn>=0.12
 jupyter>=1.0
 ipykernel>=6.0
 pytest>=7.4
+
+# Интерактивный веб-дашборд
+streamlit>=1.50
+plotly>=5.24
